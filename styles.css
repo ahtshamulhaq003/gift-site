@@ -1,0 +1,86 @@
+body{
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background: linear-gradient(#a2d2ff, #EFB0C9);
+    color:#ffffff;
+}
+#bff{
+    width: 150px;
+    border: 6px solid#EFB0C9;
+    border-radius: 50%;
+}
+h1,h2,h3,p,h4{
+    text-shadow: 0 0 2px black;
+}
+#bday{
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 0 0;
+}
+#bdate{
+    background: #EFB0C9;
+    padding: 5px 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     
+}
+.gift-section{
+    margin-top: 20px;
+}
+.gift-title{
+    margin-bottom: 10px;
+}
+.gift-hint{
+    margin-top: 0;
+}
+.gift-img{
+    background-image: url("images/gift-cover.jpg");
+    background-size: cover;
+    height: 400px;
+    width: 400px;
+    border: 4px solid white;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+#gift-img-happy:hover{
+    background-image: url(images/happy.gif);
+}
+#gift-img-hot:hover{
+    background-image: url("images/hot.gif");
+}
+#gift-img-gen:hover{
+    background-image: url(images/genius.gif);
+}
+#gift-img-bad:hover{
+    background-image: url("images/badass.gif");
+}
+#gift-img-cheers{
+    height: 200px;
+}
+#gift-img-cheers:hover{
+    background-image: url("images/cheers.gif");
+}
+#footer{
+    width: 400px;
+    margin: 40px auto 20px;
+    font-style: italic;
+}
+a{
+    color: white;
+}
+/*
+Challenge:
+Style the app according to the provided design.
+The font is called "Happy Monkey" and can be
+embedded via Google Fonts.
+
+Don't know how to make an image round? Google it!
+Also, consider how you should select the image 
+(class vs id vs element selector).
+*/
